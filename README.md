@@ -3,9 +3,9 @@ Lesson 8 Homework Serene Ng
 
 ## ADE644 Lesson 8: M5StickS3 SoftAP Provisioning + Sinric Pro Cloud Elements
 
-### Demo Video
-
-**▶ Video link:** https://youtu.be/xp5UbCGaGEo
+### Demo Video (Student Submission)
+* **Student Name:** Serene Ng Shy Hooi
+* **Video Link:** https://youtu.be/xp5UbCGaGEo
 
 | Part | Content |
 |---|---|
@@ -34,7 +34,7 @@ An M5StickS3 (ESP32-S3-PICO-1-N8R8) works as a cloud-controlled display:
 platformio.ini               Build configuration (pioarduino / Arduino-ESP32 core 3.x+)
 src/main.cpp                 Firmware (sanitised: no real keys)
 include/secrets.example.h    Template for Sinric Pro credentials
-include/mbedtls_hmac_shim.h  Placeholder shim header (not needed with core 3.x+)
+include/mbedtls_hmac_shim.h  mbedTLS HMAC compatibility shim (force-included via platformio.ini)
 REFLECTION.md                Strategic reflection (4 questions)
 ```
 
